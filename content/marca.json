@@ -1,0 +1,55 @@
+{
+  "_fontes": "Instagram @ribeira.biju (bio, 56 publicações de 24 ago a 26 nov 2026, destaques «COLEÇÃO», «encomendas» e «pagamentos») e o WhatsApp da bio (wa.link/neez93). Lido a 28 nov 2026.",
+  "nome": "Ribeira Biju",
+  "instagram": "ribeira.biju",
+  "whatsapp": "351911712800",
+  "email": "",
+  "lema": "Brilha à tua maneira.",
+  "descricao": "Bijuteria em aço inoxidável, dourada e prateada, que não escurece. Peças essenciais e em tendência, enviadas do Porto para Portugal e Espanha.",
+  "bio": "Curadoria de peças essenciais e em tendência. Aço inoxidável e modelos em cordão.",
+  "origem": "Nasceu à beira do Douro, no Porto.",
+  "historia": [
+    "A Ribeira Biju nasceu à beira do Douro, da vontade de criar algo próprio — com cuidado em cada detalhe.",
+    "É uma curadoria de peças essenciais e em tendência, em aço inoxidável, para quem escolhe brilhar à sua maneira, todos os dias.",
+    "A primeira coleção, o Drop 01, chegou a 3 de setembro de 2026. Desde então há novidades quase todas as semanas."
+  ],
+  "_historia_fontes": "DcbEGKfjE5H (24 ago: «Nasceu à beira do Douro», «A marca nasceu de vontade de criar algo próprio – com cuidado em cada detalhe»), DcgO6nCssTb (26 ago: «Uma marca feita para quem escolhe brilhar à sua maneira, todos os dias»), Dc0tN97MQ_y (3 set: «Chegou o Drop 01… A nossa primeira coleção»).",
+  "envios": {
+    "ctt": "CTT registado a partir de 4,00 €",
+    "gratisAcima": 30,
+    "prazo": "2 a 3 dias úteis",
+    "maos": "Entrega em mãos no Porto e em Gaia, grátis em compras acima de 20 €",
+    "destinos": "Portugal e Espanha",
+    "mimo": "Todas as encomendas levam uma caixinha e um mimo surpresa.",
+    "_fontes": "destaque «encomendas» (CTT registado a partir de 4,00 €; portes grátis em compras superiores a 30 €; entrega em 2-3 dias úteis; entrega em mãos Gaia/Porto grátis em compras superiores a 20 €; caixinha + mimo surpresa) e Dc0tN97MQ_y («Envio para Portugal e Espanha»)."
+  },
+  "pagamentos": ["MB WAY", "Revolut", "transferência bancária (IBAN)"],
+  "_pagamentos_fonte": "destaque «pagamentos»: MB WAY, Revolut, IBAN.",
+  "empresa": {
+    "nome": "",
+    "nif": "",
+    "morada": ""
+  },
+  "cuidados": {
+    "titulo": "Pequenos cuidados, mais brilho.",
+    "frase": "O aço inoxidável foi feito para usar todos os dias. Para o banho dourado manter o brilho durante anos, bastam cuidados muito simples.",
+    "passos": [
+      { "t": "Usa-as, desfruta-as.", "d": "Mas, quando possível, evita o contacto prolongado com água, perfume e cremes." },
+      { "t": "Perfume primeiro. Bijuteria depois.", "d": "Deixa os produtos absorverem antes de colocares as tuas peças." },
+      { "t": "Depois de usar, limpa suavemente.", "d": "Um pano macio e seco ajuda a remover resíduos e a manter o brilho." },
+      { "t": "Guarda-as bem.", "d": "Num local seco e, de preferência, separadas umas das outras." },
+      { "t": "Um pequeno cuidado faz a diferença.", "d": "Quanto melhor cuidares das tuas peças, mais tempo poderás desfrutar delas." }
+    ],
+    "_fonte": "DeKdwuRDGU8 (6 out 2026), o guia de 7 imagens."
+  },
+  "mix": {
+    "titulo": "Sozinha ou em mix.",
+    "frase": "As peças combinam entre si: usa uma só, ou junta duas ou três para criares o teu mix.",
+    "looks": [
+      { "nome": "Simples e chique", "pecas": ["noah"] },
+      { "nome": "Romântico e luminoso", "pecas": ["noah", "stella"] },
+      { "nome": "O mix perfeito", "pecas": ["noah", "lara", "siena"] }
+    ],
+    "_fonte": "Dd2BvnSjJsH (28 set 2026): LOOK 1 Simples & Chic (NOAH), LOOK 2 Romântico & Luminoso (NOAH + STELLA), LOOK 3 Full Layering – O Mix Perfeito (NOAH + LARA + SIENA); DdZr2qQMC52 («Sozinha ou em mix, tu decides»)."
+  }
+}

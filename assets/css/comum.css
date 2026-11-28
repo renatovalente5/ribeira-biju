@@ -1,0 +1,62 @@
+/* O que as três propostas partilham e que não se vê: arrumação base, acessibilidade, o aviso do cesto, as
+   gavetas, a barrinha das propostas e o «[por confirmar]». O aspeto de cada site está em a.css, b.css e c.css. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
+body > main { flex: 1 0 auto; }
+img, svg, video { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li, label, figcaption, dd { text-wrap: pretty; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+input, select, textarea, button { font: inherit; }
+@media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.icone { width: 24px; height: 24px; flex: none; }
+
+.saltar { position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 16px; border-radius: 999px; background: #1d1b19; color: #fff; text-decoration: none; }
+.saltar:focus { top: 12px; }
+.sr, .lr-sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+
+/* o que a marca ainda não disse (só na pré-visualização; um teste impede que vá para o ar) */
+.por-confirmar { display: inline; padding: 0 .3em; border-radius: 4px; background: #FFF1D6; color: #7A4A00; font-weight: 500; font-size: .92em; box-decoration-break: clone; -webkit-box-decoration-break: clone; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+/* Livro de Reclamações: discreto, só no rodapé (legal-comum v1.1) */
+.lr-discreto { display: inline-flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; min-height: 24px; }
+.lr-discreto:hover, .lr-discreto:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.lr-icone { width: 18px; height: 18px; flex: none; }
+
+/* bolinhas das cores (dourado, prateado…) */
+.bolinhas { display: inline-flex; gap: 4px; align-items: center; }
+.bolinhas i { width: 11px; height: 11px; border-radius: 50%; background: var(--c); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .14); }
+
+/* o aviso «juntaste ao cesto» */
+.aviso-cesto { position: fixed; z-index: 60; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); width: min(560px, calc(100% - 24px)); display: flex; align-items: center; gap: 12px; padding: 12px 14px 12px 16px; border-radius: 18px; background: #1F1A17; color: #FBF8F3; box-shadow: 0 12px 40px rgb(0 0 0 / .28); font-size: 15px; line-height: 1.35; opacity: 0; visibility: hidden; transform: translate(-50%, 12px); transition: opacity .25s, transform .25s, visibility 0s .25s; }
+.aviso-cesto--ver { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .25s, transform .25s; }
+.aviso-cesto span:nth-child(2) { flex: 1; min-width: 0; }
+.aviso-cesto__icone { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #C9A35F; color: #1F1A17; font-weight: 700; flex: none; }
+.aviso-cesto a { flex: none; padding: 8px 12px; border-radius: 999px; background: #FBF8F3; color: #1F1A17; font-weight: 600; text-decoration: none; white-space: nowrap; }
+
+/* gavetas (menu, procura) */
+dialog.gaveta { margin: 0; padding: 0; border: 0; max-width: none; max-height: none; color: inherit; }
+dialog.gaveta::backdrop { background: rgb(20 16 12 / .42); }
+.procura__campo { display: flex; align-items: center; gap: 10px; }
+.procura__campo input { flex: 1; min-width: 0; border: 0; background: transparent; outline: none; font-size: 18px; padding: 10px 0; color: inherit; }
+.procura__resultados { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.procura__resultados a { display: flex; align-items: center; gap: 12px; padding: 8px; border-radius: 14px; text-decoration: none; }
+.procura__resultados img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; flex: none; }
+.procura__resultados span { display: grid; gap: 2px; }
+.procura__resultados small { opacity: .72; font-size: 14px; }
+
+/* a barrinha das três propostas (só na pré-visualização) */
+.propostas { position: fixed; z-index: 50; left: 50%; bottom: max(12px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; gap: 4px; padding: 5px; border-radius: 999px; background: rgb(24 22 20 / .9); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 8px 30px rgb(0 0 0 / .25); font: 500 13px/1 system-ui, -apple-system, sans-serif; color: #fff; transition: opacity .2s, visibility 0s; }
+.propostas > span { padding: 0 8px 0 10px; opacity: .7; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; }
+.propostas a { display: inline-flex; gap: 6px; align-items: center; min-height: 34px; padding: 0 12px; border-radius: 999px; color: #fff; text-decoration: none; white-space: nowrap; }
+.propostas a[aria-current="true"] { background: #fff; color: #181614; }
+.propostas.no-fim { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, visibility 0s .2s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,7 @@
+/* Letras do site (só o latim; servidas daqui, sem pedidos à Google). Uma por proposta, nenhuma noutro site:
+   A «Cais»: Brygada 1918 (títulos) + Afacad · B «Douro»: Kumbh Sans · C «Mix»: Parkinsans */
+@font-face { font-family: 'Brygada 1918'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(brygada-1918.woff2) format('woff2'); }
+@font-face { font-family: 'Brygada 1918'; font-style: italic; font-weight: 400 700; font-display: swap; src: url(brygada-1918-italico.woff2) format('woff2'); }
+@font-face { font-family: 'Afacad'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(afacad.woff2) format('woff2'); }
+@font-face { font-family: 'Kumbh Sans'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(kumbh-sans.woff2) format('woff2'); }
+@font-face { font-family: 'Parkinsans'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(parkinsans.woff2) format('woff2'); }

@@ -1,0 +1,230 @@
+{
+  "_nota": "As peças tiradas das publicações e do destaque «COLEÇÃO» do Instagram (as fontes estão em cada peça). Os PREÇOS ainda não estão em lado nenhum (nem nas imagens): «preco» fica null e o site mostra «[por confirmar: preço]». Nomes entre aspas na legenda = nomes da marca; os outros são descritivos («Anel Cruz»).",
+  "categorias": [
+    { "id": "colares", "nome": "Colares", "singular": "Colar", "frase": "Do clássico que combina com tudo ao coração delicado: para usar sozinhos ou em mix.", "foto": "camisola" },
+    { "id": "brincos", "nome": "Brincos", "singular": "Brincos", "frase": "Argolas, gotas e pendentes, em dourado e prateado, para todos os dias.", "foto": "orelha-eva" },
+    { "id": "pulseiras", "nome": "Pulseiras", "singular": "Pulseira", "frase": "Uma, três ou cinco: correntes, cabos e pendentes para combinar à tua maneira.", "foto": "pulso" },
+    { "id": "aneis", "nome": "Anéis", "singular": "Anel", "frase": "Três estilos, três formas de brilhar.", "foto": "aneis-mao" }
+  ],
+  "cores": {
+    "dourado": { "rotulo": "Dourado", "cor": "#C9A35F" },
+    "prateado": { "rotulo": "Prateado", "cor": "#C5C8CB" },
+    "bicolor": { "rotulo": "Bicolor", "cor": "linear-gradient(135deg, #C9A35F 50%, #C5C8CB 50%)" },
+    "verde": { "rotulo": "Verde", "cor": "#1E8A4C" },
+    "branco": { "rotulo": "Branco", "cor": "#ECEBE7" },
+    "azul": { "rotulo": "Azul", "cor": "#1F4FC1" }
+  },
+  "pecas": [
+    {
+      "id": "noah", "nome": "Colar Noah", "categoria": "colares", "data": "2026-09-14",
+      "frase": "O clássico que combina com tudo. Sozinho, para um look simples e elegante, ou com outros colares, para criares o teu próprio mix.",
+      "detalhes": ["Malha snake plana", "Aço inoxidável", "À prova de água"],
+      "cor": "dourado", "fotos": ["noah-1", "noah-2"], "preco": null,
+      "fontes": ["DdSBnXHDOQx", "Dd2BvnSjJsH", "DeACiuCMjT0", "COLEÇÃO 1"]
+    },
+    {
+      "id": "stella", "nome": "Colar Stella", "categoria": "colares", "data": "2026-09-17",
+      "frase": "Um coração delicado que fica bem sozinho ou em mix. Do look casual ao mais elegante.",
+      "detalhes": ["Pendente de coração", "Aço inoxidável", "Não escurece"],
+      "cor": "dourado", "fotos": ["stella-1"], "preco": null,
+      "fontes": ["DdZr2qQMC52", "COLEÇÃO 7"]
+    },
+    {
+      "id": "lara", "nome": "Colar Lara", "categoria": "colares", "data": "2026-09-11",
+      "frase": "Pronta para sair? O toque certo que transforma o básico em chique.",
+      "detalhes": ["Aço inoxidável", "Não escurece"],
+      "cor": "dourado", "fotos": ["lara-1", "lara-2"], "preco": null,
+      "fontes": ["DdKSlAWMGhf", "DfIaenzjPWT", "COLEÇÃO 10, 17"]
+    },
+    {
+      "id": "siena", "nome": "Colar Siena", "categoria": "colares", "data": "2026-09-06",
+      "frase": "Simples, elegante e fácil de combinar: o detalhe que torna o teu look especial.",
+      "detalhes": ["Elo com zircónias", "Aço inoxidável"],
+      "cor": "dourado", "fotos": ["siena-1"], "preco": null,
+      "fontes": ["Dc9RVpgDHKy", "COLEÇÃO 2"]
+    },
+    {
+      "id": "amara", "nome": "Colar Amara", "categoria": "colares", "data": "2026-11-02",
+      "frase": "Pérolas e dourado, numa combinação que não passa despercebida. Um equilíbrio entre delicadeza e personalidade.",
+      "detalhes": ["Pérolas", "Pendente dourado"],
+      "cor": "dourado", "fotos": ["amara-1"], "preco": null,
+      "fontes": ["DfQQ_VFMTof"]
+    },
+    {
+      "id": "ambar", "nome": "Colar de contas âmbar", "categoria": "colares", "data": "2026-10-17",
+      "frase": "Contas em tons âmbar com detalhes em aço inoxidável. O favorito deste outono.",
+      "detalhes": ["Contas em tons âmbar", "Detalhes em aço inoxidável"],
+      "cor": null, "fotos": ["ambar-1"], "preco": null,
+      "fontes": ["Demu7susUvQ", "COLEÇÃO 15"]
+    },
+    {
+      "id": "escapulario", "nome": "Escapulário", "categoria": "colares", "data": "2026-10-13",
+      "frase": "Três modelos, com detalhes distintos para descobrires, em dourado ou bicolor.",
+      "detalhes": ["Aço inoxidável", "Duas medalhas"],
+      "opcoes": { "rotulo": "Modelo", "valores": [
+        { "id": "m1", "rotulo": "Dourado", "cor": "dourado", "foto": "escapulario-1" },
+        { "id": "m2", "rotulo": "Bicolor, com coração", "cor": "bicolor", "foto": "escapulario-2" },
+        { "id": "m3", "rotulo": "Bicolor, com medalhas", "cor": "bicolor", "foto": "escapulario-3" }
+      ] },
+      "fotos": ["escapulario-1", "escapulario-2", "escapulario-3", "escapulario-4"], "preco": null,
+      "fontes": ["DecnoXDDGOX", "DefMYI8MXkd", "Df0SdzsMTCt", "COLEÇÃO 13"]
+    },
+    {
+      "id": "coracoes-prateados", "nome": "Colares de coração", "categoria": "colares", "data": "2026-11-24",
+      "frase": "Para quem não resiste a um detalhe em forma de coração: quatro formas diferentes de dar um toque especial aos teus looks.",
+      "detalhes": ["Corrente prateada", "Quatro modelos"],
+      "cor": "prateado", "fotos": ["prateados-1"], "preco": null, "porConfirmar": "os nomes dos quatro modelos",
+      "fontes": ["DgI5ff2AYIM"]
+    },
+    {
+      "id": "valentina", "nome": "Conjunto Valentina", "categoria": "colares", "data": "2026-09-23",
+      "frase": "Colar e pulseira de corações. Dourado e prateado juntos? Sim, e fica tão bem.",
+      "detalhes": ["Colar e pulseira", "Bicolor"],
+      "cor": "bicolor", "fotos": ["valentina-1"], "preco": null,
+      "fontes": ["DdpPicrDFxo"]
+    },
+    {
+      "id": "alba", "nome": "Brincos Alba", "categoria": "brincos", "data": "2026-09-15",
+      "frase": "Os dourados ou os prateados? Porquê escolher só uns.",
+      "detalhes": ["Argola oval", "Aço inoxidável", "Não escurece"],
+      "opcoes": { "rotulo": "Cor", "valores": [
+        { "id": "dourado", "rotulo": "Dourado", "cor": "dourado", "foto": "alba-2" },
+        { "id": "prateado", "rotulo": "Prateado", "cor": "prateado", "foto": "alba-3" }
+      ] },
+      "fotos": ["alba-1", "alba-2", "alba-3"], "preco": null,
+      "fontes": ["DdUlpZcMaVK", "Ddw2UohsDZ9", "DeACiuCMjT0", "COLEÇÃO 5"]
+    },
+    {
+      "id": "gota", "nome": "Brincos Gota", "categoria": "brincos", "data": "2026-09-08",
+      "frase": "Um brinco versátil que combina simplesmente com tudo. Fica bem de qualquer maneira.",
+      "detalhes": ["Aço inoxidável", "Não escurece"],
+      "cor": "dourado", "fotos": ["gota-1"], "preco": null,
+      "fontes": ["DdClSB_sNe2", "COLEÇÃO 4"]
+    },
+    {
+      "id": "lia", "nome": "Brincos Lía", "categoria": "brincos", "data": "2026-09-19",
+      "frase": "A nossa argola canelada. Pequena, dourada e leve, para usar todos os dias, com tudo.",
+      "detalhes": ["Argola canelada", "Leve", "Aço inoxidável"],
+      "cor": "dourado", "fotos": ["lia-1", "lia-2"], "preco": null,
+      "fontes": ["Ddeup5LDKpb", "DdgcjBLswVh", "COLEÇÃO 6"]
+    },
+    {
+      "id": "aurora", "nome": "Brincos Aurora", "categoria": "brincos", "data": "2026-09-04",
+      "frase": "Um detalhe que faz toda a diferença.",
+      "detalhes": ["Argola com pendente", "Aço inoxidável"],
+      "cor": "dourado", "fotos": ["aurora-1", "aurora-2"], "preco": null,
+      "fontes": ["Dc4Jnt7sDWK", "COLEÇÃO 3"]
+    },
+    {
+      "id": "bela", "nome": "Brincos Bela", "categoria": "brincos", "data": "2026-10-19",
+      "frase": "Um clássico com cruz e zircónias, para elevar o teu look.",
+      "detalhes": ["Cruz com zircónias", "Aço inoxidável", "Não escurece"],
+      "cor": "dourado", "fotos": ["bela-1"], "preco": null,
+      "fontes": ["Der_1YfML3l"]
+    },
+    {
+      "id": "amora", "nome": "Brincos Amora", "categoria": "brincos", "data": "2026-10-21",
+      "frase": "Têm o tamanho ideal para se destacarem sem esforço: nem demasiado discretos, nem exagerados.",
+      "detalhes": ["Corações", "Aço inoxidável"],
+      "cor": "dourado", "fotos": ["amora-1"], "preco": null,
+      "fontes": ["DexJSiujEZZ"]
+    },
+    {
+      "id": "eva", "nome": "Brincos Eva", "categoria": "brincos", "data": "2026-10-28",
+      "frase": "Dourado e madrepérola: uma combinação que nunca passa de moda.",
+      "detalhes": ["Trevo de madrepérola", "Argola dourada"],
+      "cor": "dourado", "fotos": ["eva-1", "eva-2"], "preco": null,
+      "fontes": ["DfDZKDCDKCd", "COLEÇÃO 19"]
+    },
+    {
+      "id": "correntes", "nome": "Pulseiras de corrente", "categoria": "pulseiras", "data": "2026-09-10",
+      "frase": "Cinco modelos e é difícil escolher só um. Usa uma sozinha ou mistura-as.",
+      "detalhes": ["Aço inoxidável", "Cinco modelos"],
+      "opcoes": { "rotulo": "Modelo", "valores": [
+        { "id": "leonor", "rotulo": "Leonor" },
+        { "id": "carolina", "rotulo": "Carolina" },
+        { "id": "matilde", "rotulo": "Matilde" },
+        { "id": "beatriz", "rotulo": "Beatriz" },
+        { "id": "sofia", "rotulo": "Sofia" }
+      ] },
+      "fotos": ["corrente-1", "corrente-2", "corrente-3"], "preco": null,
+      "fontes": ["DdHtNnqjIFn", "DduIcums1uj", "COLEÇÃO 8, 9, 12"]
+    },
+    {
+      "id": "luz", "nome": "Pulseira Luz", "categoria": "pulseiras", "data": "2026-11-01",
+      "frase": "A mesma elegância, em dois tons. Qual é a tua preferida?",
+      "detalhes": ["Pendente com zircónias", "Aço inoxidável"],
+      "opcoes": { "rotulo": "Cor", "valores": [
+        { "id": "dourado", "rotulo": "Dourado", "cor": "dourado" },
+        { "id": "prateado", "rotulo": "Prateado", "cor": "prateado" }
+      ] },
+      "fotos": ["luz-1"], "preco": null,
+      "fontes": ["DfNhoHmsCqO", "COLEÇÃO 16"]
+    },
+    {
+      "id": "cabo-torcido", "nome": "Pulseira de cabo torcido", "categoria": "pulseiras", "data": "2026-11-07",
+      "frase": "Cabo torcido em aço inoxidável, com zircónias. Elegante, delicada e cheia de personalidade.",
+      "detalhes": ["Cabo torcido", "Zircónias", "Aço inoxidável"],
+      "opcoes": { "rotulo": "Modelo", "valores": [
+        { "id": "cruz", "rotulo": "Cruz" },
+        { "id": "trevo", "rotulo": "Trevo" }
+      ] },
+      "fotos": ["torcido-1"], "preco": null,
+      "fontes": ["DfdKKcoMAyq"]
+    },
+    {
+      "id": "cabo-rigido", "nome": "Pulseira de cabo rígido", "categoria": "pulseiras", "data": "2026-10-26",
+      "frase": "Em tons vibrantes. Usa uma só ou mistura as três com as tuas pulseiras de sempre.",
+      "detalhes": ["Cabo de aço rígido", "Ajustável"],
+      "opcoes": { "rotulo": "Cor", "valores": [
+        { "id": "verde", "rotulo": "Verde", "cor": "verde" },
+        { "id": "branco", "rotulo": "Branco", "cor": "branco" },
+        { "id": "azul", "rotulo": "Azul", "cor": "azul" }
+      ] },
+      "fotos": ["rigido-1", "rigido-2"], "preco": null,
+      "fontes": ["De-KLv4DNI6", "COLEÇÃO 18"]
+    },
+    {
+      "id": "mia", "nome": "Anel Mía", "categoria": "aneis", "data": "2026-09-07",
+      "frase": "Anel dourado com detalhes brilhantes.",
+      "detalhes": ["Zircónias", "Aço inoxidável"],
+      "cor": "dourado", "fotos": ["mia-1", "tres-aneis"], "preco": null,
+      "fontes": ["DdAAJRVjNYT", "DdADu9-s7Qj", "COLEÇÃO 11"]
+    },
+    {
+      "id": "maia", "nome": "Anel Maia", "categoria": "aneis", "data": "2026-09-07",
+      "frase": "Anel dourado de bandas entrelaçadas.",
+      "detalhes": ["Bandas entrelaçadas", "Aço inoxidável"],
+      "cor": "dourado", "fotos": ["maia-1", "tres-aneis"], "preco": null,
+      "fontes": ["DdAAJRVjNYT", "DdADu9-s7Qj", "Ddi-eIaDDCR"]
+    },
+    {
+      "id": "monet", "nome": "Anel Monet", "categoria": "aneis", "data": "2026-09-07",
+      "frase": "Anel prateado de design texturado.",
+      "detalhes": ["Textura martelada", "Aço inoxidável"],
+      "cor": "prateado", "fotos": ["monet-1", "tres-aneis"], "preco": null,
+      "fontes": ["DdAAJRVjNYT", "DdADu9-s7Qj"]
+    },
+    {
+      "id": "anel-cruz", "nome": "Anel Cruz", "categoria": "aneis", "data": "2026-11-14",
+      "frase": "Uma cruz com zircónias, em tendência.",
+      "detalhes": ["Zircónias", "Aço inoxidável", "Ajustável"],
+      "cor": "dourado", "fotos": ["cruz-1", "tres-estilos", "tres-estilos-mao"], "preco": null,
+      "fontes": ["DfvN71njK2_"]
+    },
+    {
+      "id": "anel-coracoes", "nome": "Anel Corações", "categoria": "aneis", "data": "2026-11-14",
+      "frase": "Corações coloridos, para dar cor a qualquer look.",
+      "detalhes": ["Pedras coloridas", "Aço inoxidável", "Ajustável"],
+      "cor": "dourado", "fotos": ["coracoes-1", "tres-estilos", "tres-estilos-mao"], "preco": null,
+      "fontes": ["DfvN71njK2_"]
+    },
+    {
+      "id": "anel-trio", "nome": "Anel Trio ondulado", "categoria": "aneis", "data": "2026-11-14",
+      "frase": "Três ondas num só anel.",
+      "detalhes": ["Três ondas", "Aço inoxidável", "Ajustável"],
+      "cor": "dourado", "fotos": ["trio-1", "tres-estilos", "tres-estilos-mao"], "preco": null,
+      "fontes": ["DfvN71njK2_"]
+    }
+  ]
+}

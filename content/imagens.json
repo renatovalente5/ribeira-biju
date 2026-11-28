@@ -1,0 +1,565 @@
+{
+ "alba-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "alba-2": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "alba-3": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "amara-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "ambar-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "amora-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "aurora-1": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "aurora-2": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "bela-1": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "coracoes-1": {
+  "w": 476,
+  "h": 476,
+  "larguras": [
+   360,
+   476
+  ],
+  "tipo": "pecas"
+ },
+ "corrente-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "corrente-2": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "corrente-3": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "cruz-1": {
+  "w": 475,
+  "h": 475,
+  "larguras": [
+   360,
+   475
+  ],
+  "tipo": "pecas"
+ },
+ "escapulario-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "escapulario-2": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "escapulario-3": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "escapulario-4": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "eva-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "eva-2": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "gota-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "lara-1": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "lara-2": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "lia-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "lia-2": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "luz-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "maia-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "mia-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "monet-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "noah-1": {
+  "w": 1074,
+  "h": 1074,
+  "larguras": [
+   360,
+   720,
+   1074
+  ],
+  "tipo": "pecas"
+ },
+ "noah-2": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "prateados-1": {
+  "w": 720,
+  "h": 720,
+  "larguras": [
+   360,
+   720
+  ],
+  "tipo": "pecas"
+ },
+ "rigido-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "rigido-2": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "siena-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "stella-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "torcido-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "tres-aneis": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "tres-estilos-mao": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "tres-estilos": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "trio-1": {
+  "w": 475,
+  "h": 475,
+  "larguras": [
+   360,
+   475
+  ],
+  "tipo": "pecas"
+ },
+ "valentina-1": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   360,
+   720,
+   1080,
+   1080
+  ],
+  "tipo": "pecas"
+ },
+ "amara": {
+  "w": 1200,
+  "h": 1500,
+  "larguras": [
+   480,
+   800,
+   1200,
+   1200
+  ],
+  "tipo": "fotos"
+ },
+ "aneis-mao": {
+  "w": 1200,
+  "h": 1500,
+  "larguras": [
+   480,
+   800,
+   1200,
+   1200
+  ],
+  "tipo": "fotos"
+ },
+ "caixinha": {
+  "w": 1152,
+  "h": 1440,
+  "larguras": [
+   480,
+   800,
+   1152
+  ],
+  "tipo": "fotos"
+ },
+ "camisola-castanha": {
+  "w": 1200,
+  "h": 1500,
+  "larguras": [
+   480,
+   800,
+   1200,
+   1200
+  ],
+  "tipo": "fotos"
+ },
+ "camisola": {
+  "w": 1200,
+  "h": 1500,
+  "larguras": [
+   480,
+   800,
+   1200,
+   1200
+  ],
+  "tipo": "fotos"
+ },
+ "correntes-maos": {
+  "w": 720,
+  "h": 900,
+  "larguras": [
+   480,
+   720
+  ],
+  "tipo": "fotos"
+ },
+ "escapulario": {
+  "w": 720,
+  "h": 900,
+  "larguras": [
+   480,
+   720
+  ],
+  "tipo": "fotos"
+ },
+ "mix": {
+  "w": 720,
+  "h": 900,
+  "larguras": [
+   480,
+   720
+  ],
+  "tipo": "fotos"
+ },
+ "orelha-eva": {
+  "w": 1200,
+  "h": 1500,
+  "larguras": [
+   480,
+   800,
+   1200,
+   1200
+  ],
+  "tipo": "fotos"
+ },
+ "orelha-marinheiro": {
+  "w": 648,
+  "h": 810,
+  "larguras": [
+   480,
+   648
+  ],
+  "tipo": "fotos"
+ },
+ "pescoco-lara": {
+  "w": 720,
+  "h": 900,
+  "larguras": [
+   480,
+   720
+  ],
+  "tipo": "fotos"
+ },
+ "pulso": {
+  "w": 1122,
+  "h": 1402,
+  "larguras": [
+   480,
+   800,
+   1122
+  ],
+  "tipo": "fotos"
+ },
+ "tabuleiro": {
+  "w": 666,
+  "h": 832,
+  "larguras": [
+   480,
+   666
+  ],
+  "tipo": "fotos"
+ }
+}
