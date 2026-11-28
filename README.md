@@ -10,6 +10,8 @@ marca, já escrita (peças, cor ou modelo, quantidade e a forma de entrega); a m
   - A «Cais» na raiz — marfim, castanho e dourado do logótipo; Brygada 1918 + Afacad;
   - B «Douro» em `/propostas/b/` — o petróleo das primeiras publicações da marca e dourado; Kumbh Sans;
   - C «Mix» em `/propostas/c/` — branca e arredondada, com o «Cria o teu mix»; Parkinsans.
+- À marca só foi a **A** (28 nov 2026): a barrinha das propostas saiu (o `P` de `scripts/construir.sh`); a B e a C
+  continuam construídas em `/propostas/b/` e `/propostas/c/`, sem ligação.
 - Conteúdo: `content/marca.json` (textos, envios, pagamentos e cuidados, com as fontes) e `content/pecas.json` (26
   peças, das publicações e do destaque «COLEÇÃO»). Os **preços** e a identificação de quem vende ainda não estão em
   lado nenhum: aparecem «[por confirmar: …]» e o `testar.mjs --final` não deixa ir para o ar assim.
@@ -20,6 +22,6 @@ marca, já escrita (peças, cor ou modelo, quantidade e a forma de entrega); a m
 
 ```sh
 /usr/bin/python3 scripts/imagens.py   # versões web das fotografias e os cartões de partilha (só quando media/ muda)
-sh scripts/construir.sh                # gera _site/ com as três propostas (local: node scripts/servir.mjs → http://127.0.0.1:8995)
+sh scripts/construir.sh                # gera _site/ (A na raiz; B e C sem ligação) (local: node scripts/servir.mjs → http://127.0.0.1:8995)
 node scripts/testar.mjs                # ligações, imagens, partilhas, noindex, o cesto e as frases que a lei proíbe
 ```

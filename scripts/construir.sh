@@ -8,7 +8,10 @@ cd "$(dirname "$0")/.."
 B="${1:-}"
 S="${2:-http://127.0.0.1:8995}"
 V="$(date +%s | tail -c 7)"
-P="{\"a\":\"$B\",\"b\":\"$B/propostas/b\",\"c\":\"$B/propostas/c\"}"
+# A barrinha para trocar de proposta mostra as que estão no P. À marca só foi a A (28 nov 2026, «Envia só a opção A»):
+# o P só tem a A, por isso a barrinha sai; a B e a C continuam construídas em /propostas/b/ e /propostas/c/, sem ligação.
+# Para as mostrar outra vez: P="{\"a\":\"$B\",\"b\":\"$B/propostas/b\",\"c\":\"$B/propostas/c\"}"
+P="{\"a\":\"$B\"}"
 node src/build.mjs --variante=a --base="$B" --base-img="$B" --site="$S" --propostas="$P" --saida=_site --versao="$V"
 for v in b c; do
   if [ -f "src/$v.mjs" ]; then

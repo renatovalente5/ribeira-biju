@@ -4,7 +4,8 @@ import { CFG, MARCA, esc, asset, absoluto, absolutoAsset } from './util.mjs';
 export const PROPOSTAS = { a: 'Cais', b: 'Douro', c: 'Mix' };
 
 function propostas(caminho) {
-  if (!CFG.previa || !CFG.propostas) return '';
+  // com uma só proposta à vista (à marca só foi a A) não há nada para trocar: sem barrinha
+  if (!CFG.previa || !CFG.propostas || Object.keys(CFG.propostas).length < 2) return '';
   const links = Object.entries(CFG.propostas).map(([v, base]) => {
     const atual = v === CFG.variante;
     return `<a href="${base}${caminho}"${atual ? ' aria-current="true"' : ''}><strong>${v.toUpperCase()}</strong> ${esc(PROPOSTAS[v])}</a>`;

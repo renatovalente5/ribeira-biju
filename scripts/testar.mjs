@@ -62,6 +62,8 @@ for (const f of paginas) {
   if (/\b9\d{2}\s?\d{3}\s?\d{3}\b|\b351\s?9\d{8}\b/.test(texto)) falha(f, 'número de telefone escrito à vista (o WhatsApp vai só como ligação)');
   if (!/Livro de Reclamações/.test(h)) falha(f, 'sem a ligação ao Livro de Reclamações no rodapé');
   if (!/data-ultima-linha/.test(h)) falha(f, 'o rodapé não marca a última linha (a barrinha das propostas precisa dela)');
+  if (/class="propostas"/.test(h)) falha(f, 'tem a barrinha das propostas (à marca só foi a A)');
+  if (!f.startsWith(join(site, 'propostas')) && /href="[^"]*\/propostas\//.test(h)) falha(f, 'a A liga à B ou à C (à marca só foi a A)');
   if (final && /por-confirmar/.test(h)) falha(f, 'ainda tem «[por confirmar]» (não pode ir para o ar assim)');
 }
 // as peças do cesto: uma por peça em cada proposta, com fotografia e ligação que existem
