@@ -1,5 +1,9 @@
 /* O que as três propostas partilham e que não se vê: arrumação base, acessibilidade, o aviso do cesto, as
    gavetas, a barrinha das propostas e o «[por confirmar]». O aspeto de cada site está em a.css, b.css e c.css. */
+/* «light dark» (aqui e na meta do layout), sem nenhum estilo escuro: o navegador das apps da Meta no Android,
+   com o telemóvel em modo escuro, escurece sozinho as páginas que não dizem que sabem ser escuras («only light» também
+   não chega). Como as cores do site são todas explícitas, ele fica claro; o que o browser desenharia em escuro é desenhado aqui. */
+:root { color-scheme: light dark; }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
@@ -44,6 +48,12 @@ dialog.gaveta { margin: 0; padding: 0; border: 0; max-width: none; max-height: n
 dialog.gaveta::backdrop { background: rgb(20 16 12 / .42); }
 .procura__campo { display: flex; align-items: center; gap: 10px; }
 .procura__campo input { flex: 1; min-width: 0; border: 0; background: transparent; outline: none; font-size: 18px; padding: 10px 0; color: inherit; }
+/* A cruz da procura desenhada aqui, na cor do texto do campo: a do browser muda com o modo escuro do telemóvel. */
+.procura__campo input::-webkit-search-cancel-button {
+  -webkit-appearance: none; appearance: none; width: 14px; height: 14px; margin-inline-start: 6px; cursor: pointer; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E") center / 14px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
 .procura__resultados { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .procura__resultados a { display: flex; align-items: center; gap: 12px; padding: 8px; border-radius: 14px; text-decoration: none; }
 .procura__resultados img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; flex: none; }

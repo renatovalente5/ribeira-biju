@@ -280,7 +280,13 @@ dialog.gaveta--procura[open] { display: block; margin: 12px auto auto; width: mi
 .cesto__entrega legend + * { clear: both; }
 .cesto__entrega label { display: flex; align-items: flex-start; gap: 12px; margin-top: 8px; padding: 12px 14px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--areia-2); cursor: pointer; }
 .cesto__entrega label:has(input:checked) { box-shadow: inset 0 0 0 1.5px var(--tinta); }
-.cesto__entrega input { margin: 5px 0 0; accent-color: var(--tinta); }
+/* A bolinha da entrega desenhada aqui: a do browser fica escura com o modo escuro do telemóvel. Escolhida, é uma
+   borda de 6 px (aguenta o modo de alto contraste, que apaga os fundos). */
+.cesto__entrega input {
+  -webkit-appearance: none; appearance: none; flex: none; width: 18px; height: 18px; margin: 4px 0 0; cursor: pointer;
+  border: 1.5px solid var(--tinta-2); border-radius: 50%; background: var(--branco); transition: border-width .15s, border-color .15s;
+}
+.cesto__entrega input:checked { border: 6px solid var(--tinta); }
 .cesto__entrega span { display: grid; }
 .cesto__entrega small { color: var(--tinta-2); font-size: 14.5px; }
 .cesto__nota { margin: 14px 0 0; color: var(--tinta-2); font-size: 14.5px; line-height: 1.45; }
