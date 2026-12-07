@@ -4,6 +4,8 @@
    com o telemóvel em modo escuro, escurece sozinho as páginas que não dizem que sabem ser escuras («only light» também
    não chega). Como as cores do site são todas explícitas, ele fica claro; o que o browser desenharia em escuro é desenhado aqui. */
 :root { color-scheme: light dark; }
+/* No computador em modo escuro, o «light dark» punha a barra de deslocamento escura: fica com as cores da do modo claro. */
+@media (prefers-color-scheme: dark) { :root { scrollbar-color: #c1c1c1 #fafafa; } }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
