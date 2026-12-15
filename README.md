@@ -4,7 +4,7 @@ Site da **Ribeira Biju** (@ribeira.biju): bijuteria em aço inoxidável, dourada
 do Douro · Brilha à tua maneira»). Escolhem-se as peças, juntam-se ao cesto e a encomenda segue pelo WhatsApp da
 marca, já escrita (peças, cor ou modelo, quantidade e a forma de entrega); a marca responde com o total e os portes.
 
-- Pré-visualização: https://renatovalente5.github.io/ribeira-biju/ (noindex). Três sites para a marca escolher,
+- Pré-visualização (noindex): num Worker da Cloudflare só de ficheiros (`ribeira-biju-site`, desde 14 dez 2026; o endereço está na variável `SITE_URL` do repositório). Três sites para a marca escolher,
   cada um com o seu cabeçalho, rodapé, início, loja, ficha e cesto (o conteúdo, o cesto e os textos legais são os
   mesmos):
   - A «Cais» na raiz — marfim, castanho e dourado do logótipo; Brygada 1918 + Afacad;

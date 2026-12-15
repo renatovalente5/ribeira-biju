@@ -14,7 +14,7 @@ export const CFG = { variante: 'a', base: '', baseImg: '', site: 'http://127.0.0
 
 export const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-/** Ligação dentro desta proposta: url('/loja/') → '/ribeira-biju/propostas/b/loja/'. */
+/** Ligação dentro desta proposta: url('/loja/') → '/propostas/b/loja/'. */
 export const url = (caminho = '/') => `${CFG.base}${caminho}`;
 /** Ficheiro partilhado pelas três propostas (fica na A): asset('/assets/css/a.css'). */
 export const asset = (caminho) => `${CFG.baseImg}${caminho}`;
