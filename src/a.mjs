@@ -10,6 +10,7 @@ import {
   pagamentosTexto,
 } from './conteudo.mjs';
 import { LUGAR, combinaCom, opcoesHtml } from './partes.mjs';
+import { assinatura } from './assinatura-r-digital.mjs';
 
 const MENU = [['/loja/', 'Loja'], ['/a-marca/', 'A marca'], ['/encomendas/', 'Encomendas'], ['/contactos/', 'Contactos']];
 const atual = (pg, c) => (pg.caminho === c || (c === '/loja/' && (pg.id === 'loja' || pg.id === 'peca')) ? ' aria-current="page"' : '');
@@ -93,6 +94,7 @@ function rodape() {
     <a href="${url('/privacidade/')}">Política de privacidade</a>
     ${livro()}
   </div>
+  ${assinatura()}
 </footer>`;
 }
 

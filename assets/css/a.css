@@ -181,6 +181,7 @@ dialog.gaveta--procura[open] { display: block; margin: 12px auto auto; width: mi
 .rodape__fim { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding-block: 20px 26px; border-top: 1px solid var(--areia-2); font-size: 15px; color: var(--tinta-2); }
 .rodape__fim a { text-decoration: none; min-height: 24px; display: inline-flex; align-items: center; }
 .rodape__fim a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.assinatura-rd { font-size: 15px; color: var(--tinta-2); }
 @media (max-width: 999px) {
   .rodape__dentro { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
   .rodape__marca { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; gap: 6px 24px; align-items: center; }

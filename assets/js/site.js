@@ -296,11 +296,9 @@
   const ultima = $('[data-ultima-linha]');
   if (barra && ultima) {
     const ver = () => {
-      const fundo = parseFloat(getComputedStyle(barra).bottom) || 0;
-      const topoDescanso = innerHeight - barra.offsetHeight - fundo;
       const r = ultima.getBoundingClientRect();
       const b = barra.getBoundingClientRect();
-      const tapa = r.bottom > topoDescanso && r.top < innerHeight && r.right > b.left && r.left < b.right;
+      const tapa = r.top < innerHeight && r.right > b.left && r.left < b.right;
       barra.classList.toggle('no-fim', tapa);
     };
     addEventListener('scroll', ver, { passive: true });

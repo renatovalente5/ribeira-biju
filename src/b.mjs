@@ -10,6 +10,7 @@ import {
   INICIO, LINHAS_DA_FICHA, ENCOMENDAS, CUIDADOS, SOBRE, CONTACTOS, ERRO, canalHtml, identificacao, livro, pagamentosTexto,
 } from './conteudo.mjs';
 import { LUGAR, combinaCom, opcoesHtml } from './partes.mjs';
+import { assinatura } from './assinatura-r-digital.mjs';
 
 const atual = (pg, c) => (pg.caminho === c || (c === '/loja/' && (pg.id === 'loja' || pg.id === 'peca')) ? ' aria-current="page"' : '');
 const fio = '<span class="fio" aria-hidden="true"><i></i></span>';
@@ -106,6 +107,7 @@ function rodape() {
     <a href="${url('/privacidade/')}">Política de privacidade</a>
     ${livro()}
   </div>
+  ${assinatura({ tom: 'escuro' })}
 </footer>`;
 }
 

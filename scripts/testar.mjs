@@ -6,6 +6,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { procurarFrasesProibidas } from '../legal-comum/index.mjs';
+import { conferirAssinatura } from '../src/assinatura-r-digital.mjs';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
@@ -62,6 +63,7 @@ for (const f of paginas) {
   if (/\b9\d{2}\s?\d{3}\s?\d{3}\b|\b351\s?9\d{8}\b/.test(texto)) falha(f, 'número de telefone escrito à vista (o WhatsApp vai só como ligação)');
   if (!/Livro de Reclamações/.test(h)) falha(f, 'sem a ligação ao Livro de Reclamações no rodapé');
   if (!/data-ultima-linha/.test(h)) falha(f, 'o rodapé não marca a última linha (a barrinha das propostas precisa dela)');
+  for (const e of conferirAssinatura(h)) falha(f, e);
   if (/class="propostas"/.test(h)) falha(f, 'tem a barrinha das propostas (à marca só foi a A)');
   if (!f.startsWith(join(site, 'propostas')) && /href="[^"]*\/propostas\//.test(h)) falha(f, 'a A liga à B ou à C (à marca só foi a A)');
   if (final && /por-confirmar/.test(h)) falha(f, 'ainda tem «[por confirmar]» (não pode ir para o ar assim)');
