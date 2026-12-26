@@ -124,7 +124,7 @@ export const PRIVACIDADE = {
 ${identificacao()}
 <h2>Que dados e para quê</h2>
 <ul>
-  <li><strong>Mensagens:</strong> o nome, o número e o que nos escreve no WhatsApp ou no Instagram, para responder e tratar da encomenda (12 meses).</li>
+  <li><strong>Mensagens:</strong> o nome, o número e o que nos escreve no WhatsApp ou no Instagram, para responder e tratar da encomenda. Guardamos estas mensagens enquanto fizerem falta para isso.</li>
   <li><strong>Encomendas:</strong> nome, morada de entrega, contacto e NIF (se o der), para enviar e faturar a encomenda (execução do contrato e obrigações fiscais). Guardamos as encomendas 10 anos, como a lei fiscal obriga.</li>
   <li><strong>Este site</strong> não usa cookies nem estatísticas e não tem formulários. O cesto fica guardado só no seu browser (armazenamento local), para não se perder de página para página; não nos chega nada até enviar a encomenda.</li>
 </ul>
